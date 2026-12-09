@@ -1,0 +1,2 @@
+# Week1Day2-PyAutoGUIAssignment
+PyAutoGUIAssignment
